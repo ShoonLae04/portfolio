@@ -148,6 +148,37 @@ const WINDOWS = {
 
   },
 
+  // ----- Skills & education: a "playlist" of skill groups -----
+  skills:{
+    title: 'skills.mp3',
+    icon: 'music',
+    render: () => `
+      <h2 class="win-heading-small">Skills &amp; Education</h2>
+      <h3 class="win-label">Education</h3>
+      ${EDUCATION.map((e)=>`
+        <div class="card">
+          <b>${esc(e.course)}</b>
+          <span>${esc(e.school)} . ${esc(e.dates)}</span>
+        </div>
+        `).join('')}
+
+      <h3 class="win-label">Skills<h3>
+      <ol class="playlist">
+        ${SKILLS.map((s,i)=>`
+          <li>
+            <span class="track-no">${String(i+1).padStart(2,'0')}</span>
+            <div>
+              <b>${esc(s.group)}</b>
+              <ul class="chips">${s.items.map((item)=> `<li>${esc(item)}</li>`).join('')}</ul>
+            </div>
+          </li>
+          `).join('')}
+      </ol>
+    `,
+
+  },
+
+
   contact:{
     title: 'contact',
     icon: 'phone',
@@ -352,9 +383,12 @@ function trackDetail(i, pos, total){
     <h3 class="win-label">how it works</h3>
     <ul class="points">${p.points.map((point)=> `<li> ${fmt(point)}</li>`).join('')} </ul>
 
+    
+    ${p.myPart ? `
     <h3 class="win-label">my part</h3>
-    <p>${fmt(p.myPart)}</p>
-
+    <p>${esc(p.myPart)}</p>
+    ` : ''}
+       
     <div class="detail-nav">
       <button class="btn" data-step="-1"><i data-icon="arrow-left"></i>prev track</button>
       <span>${pos} / ${total}</span>

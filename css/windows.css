@@ -17,7 +17,6 @@
 
 
 /* ---------- one window ---------- */
-/* ---------- one window ---------- */
 .win {
   position: absolute;
   width: min(1100px, 80%);          /* 80% of the space, but never wider than 1100px */
@@ -38,6 +37,11 @@
 @keyframes win-pop {
   from { transform: scale(.86); }
 }
+/* the Projects window gets more room than the others */
+.win:has(.split) {
+  width: min(1320px, 92%);
+  height: 92%;
+}
 
 
 /* ---------- title bar ---------- */
@@ -46,13 +50,13 @@
   justify-content: space-between;
   align-items: center;
   gap: 8px;
-  padding: 6px 8px 6px 12px;
+  padding: 3px 6px 3px 10px;
   cursor: grab;
   user-select: none;     /* dragging doesn't select the text */
   touch-action: none;    /* dragging doesn't scroll the page */
 
   font-family: var(--pixel);
-  font-size: 20px;
+  font-size: 17px;
   letter-spacing: .06em;
   text-transform: uppercase;
   color: #fff;
@@ -113,7 +117,7 @@
   flex: 1;                       /* take the rest of the height */
   overflow-y: auto;
   min-height: 0;
-  padding: 18px 22px 22px;
+  padding: 8px 10px 10px;
   overscroll-behavior: contain;   /* scrolling here doesn't scroll the page */
 }
 
@@ -448,7 +452,7 @@
   flex: 1;                                   /* take the rest of the height */
   min-height: 0;                             /* …and let the two sides scroll */
   display: grid;
-  grid-template-columns: minmax(200px, 34%) 1fr;   /* list | detail */
+  grid-template-columns:  minmax(220px, 26%) 1fr;   /* list | detail */
   margin-top: 12px; 
 }
 
@@ -502,6 +506,7 @@
   font-weight: 700;
   font-size: 15px;
   line-height: 1.3;
+  
 }
 
 .track-title small {
@@ -516,7 +521,7 @@
   display: flex;
   flex-direction: column;
   min-height: 0;
-  padding: 14px 22px;
+  padding: 12px 16px;
   overflow-y: auto;
   background: #fff;
   border: 1.5px solid var(--line);
@@ -543,37 +548,42 @@
 
 .detail-links a {
   color: var(--cobalt);
-}
+} 
 
 .win-heading.small {
   font-size: 36px;
+  
 }
 
-/* summary + tags on the left, screenshot on the right */
+/* summary and tags on top, the main screenshot full width under them */
 .detail-intro {
   display: grid;
-  grid-template-columns: 1fr minmax(160px, 40%);
-  gap: 18px;
+  grid-template-columns: 1fr;
+  gap: 14px;
   align-items: start;
 }
 
-.shot {
-  display: block;
-  box-sizing: border-box;   /* width 100% includes the border */
-  width: 100%;
+/* project screenshots: the whole screenshot at its real shape, never cropped */
+.track-detail img.photo {
+  aspect-ratio: auto;
   height: auto;
-  background: #fff;
-  border: 1.5px solid var(--line);
-  border-radius: 8px;
 }
 
-.shot-empty {
+/* the other screenshots: two big ones per row instead of a thin strip */
+.track-detail .gallery {
   display: grid;
-  place-items: center;
-  aspect-ratio: 4 / 3;
-  border-style: dashed;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  overflow: visible;
 }
 
+.track-detail .gallery .photo {
+  width: 100%;
+}
+
+/* a hint that photos can be opened full size */
+.photo-link img {
+  cursor: zoom-in;
+}
 .points {
   margin: 0;
   padding-left: 18px;
@@ -608,7 +618,46 @@
   height: 14px;
 }
 
+/* ---------- cards: education, achievements, activities ---------- */
+.card{
+  display:flex;
+  flex-direction:column;
+  gap: 2px;
+  margin-bottom: 10px;
+  padding: 12px 16px;
+  background: #fff;
+  border: 1.5px solid var(--line);
+  border-radius: 10px;
+}
 
+.card > span{
+  color: var(--ink-soft);
+}
+.card p { margin: 6px 0 0; }
+.card .chips { margin-top: 8px; }
+
+
+/* ---------- Skills: the playlist ---------- */
+.playlist {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.playlist > li {
+  display: grid;
+  grid-template-columns: 34px 1fr;   /* number | group + chips */
+  gap: 8px;
+  padding: 12px 0;
+  border-bottom: 1.5px dashed var(--line);
+}
+
+.playlist > li:last-child { border-bottom: none; }
+
+.playlist b {
+  display: block;
+  margin-bottom: 6px;
+}
 
 /* ---------- Contact ---------- */
 .crow {
@@ -701,9 +750,6 @@
     border-radius: 10px;
   }
 
-  .detail-intro {
-    grid-template-columns: 1fr;
-  }
 
 
 
