@@ -1,3 +1,5 @@
+
+window.addEventListener('error', (e) => alert(e.message + ' (line ' + e.lineno + ')'));
 // The About me Notepad in the middle of the desk, filled in from content.js
 function initAbout(){
   $('#about').innerHTML = `
