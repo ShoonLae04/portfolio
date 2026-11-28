@@ -153,7 +153,7 @@ const WINDOWS = {
     title: 'skills.mp3',
     icon: 'music',
     render: () => `
-      <h2 class="win-heading-small">Skills &amp; Education</h2>
+      <h2 class="win-heading small">Skills &amp; Education</h2>
       <h3 class="win-label">Education</h3>
       ${EDUCATION.map((e)=>`
         <div class="card">
@@ -162,7 +162,7 @@ const WINDOWS = {
         </div>
         `).join('')}
 
-      <h3 class="win-label">Skills<h3>
+      <h3 class="win-label">Skills</h3>
       <ol class="playlist">
         ${SKILLS.map((s,i)=>`
           <li>
@@ -260,7 +260,11 @@ function openWin(id) {
     else if (e.target.closest('[data-min]')) { win.hidden = true; updateTasks(); }
     else if (e.target.closest('[data-open]')) openWin(e.target.closest('[data-open]').dataset.open);
   });
-  win.addEventListener('pointerdown', () => focusWin(win));
+  // bring to front only if it isn't already on top
+  // (iPhone Safari cancels the tap if the page changes the moment  touch it)
+  win.addEventListener('pointerdown', () => {
+    if (Number(win.style.zIndex) !== topZ) focusWin(win);
+  });
   makeDraggable(win);
   def.init?.(win);   // ?. = only if this window has an init
 
