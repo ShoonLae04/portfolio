@@ -7,10 +7,10 @@ const ME = {
   school: 'Temasek Polytechnic',
   course: 'Diploma in Computer Engineering (T13)',
 
-  // About me: each '…' is one paragraph. Add or remove lines freely.
+  // About me:
   about: [
-    "I'm a Computer Engineering student at Temasek Polytechnic in Singapore. I enjoy software development and IOT projects, and I like to learn new things.",
-    'I’ve made things with microcontrollers, sensors and MQTT, but the work I enjoy most is software. My favourite so far is a recipe sharing platform I built with Blazor and SQL, with a smart pantry that suggests recipes from the ingredients the user already has.',    
+    "I'm a Computer Engineering student at Temasek Polytechnic in Singapore.I've worked on IoT, embedded systems, automation, data analytics and machine learning projects, and I enjoy building software most.",
+    
   ],
 
   languages: ['Java', 'JavaScript', 'HTML / CSS', 'Python', 'C / C++', 'C#', 'SQL'],
