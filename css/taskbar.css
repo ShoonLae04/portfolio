@@ -54,18 +54,7 @@
     inset 2px 2px 0 #82a3ff;               /* light edge top-left */
 }
 
-.start:hover {
-  filter: brightness(1.08);
-}
 
-/* pressed: swap the light and dark edges, nudge content 1px */
-.start:active,
-.start[aria-expanded="true"] {
-  box-shadow:
-    inset 2px 2px 0 var(--cobalt-deep),
-    inset -2px -2px 0 #82a3ff;
-  padding: 2px 11px 1px 9px;
-}
 
 
 /* ---------- tasks area (middle) ---------- */
@@ -233,4 +222,42 @@
 .menu button:hover {
   color: var(--cobalt);
   background: #e3e9ff;
+}
+
+/* ---------- resume button (next to play) ---------- */
+.resume-btn{
+  display: flex;
+  align-items:center;
+  gap: 5px;
+  padding: 1px 10px 1px 6px;
+  font-family: var(--pixel);
+  font-size: 21px;
+  text-decoration: none;  
+
+  color: #fff;
+  background: linear-gradient(180deg, #5a86ff, var(--cobalt));
+  border: 1px solid #0f2370;
+  border-radius: 4px;
+  box-shadow:
+    inset -1px -1px 0 var(--cobalt-deep),
+    inset 1px 1px 0 #82a3ff;
+
+
+}
+
+/* hover: start and resume turn navy */
+.start:hover,
+.resume-btn:hover {
+  background: linear-gradient(180deg, #2c4f86, #12305a);
+  border-color: #081a33;
+  box-shadow:
+    inset -1px -1px 0 #081a33,   /* dark edge, bottom-right */
+    inset 1px 1px 0 #4a6aa0;     /* softer light edge, top-left */
+}
+.start:active,
+.resume-btn:active {
+  transform: translateY(0);      /* back down when pressed */
+  box-shadow:
+    inset 1px 1px 0 var(--cobalt-deep),
+    inset -1px -1px 0 #82a3ff;   /* pressed-in look */
 }
