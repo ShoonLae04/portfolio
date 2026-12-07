@@ -25,18 +25,7 @@ function initClock() {
   });
 }
 
-function initMusic() {
-  const btn = $('#musicBtn');
-  let playing = false;
 
-  btn.addEventListener('click', () => {
-    playing = !playing;
-    const label = playing ? 'pause' : 'play';
-    btn.replaceChildren(icon(label), label);
-    btn.classList.toggle('on', playing);
-    
-  });
-}
 function initStartMenu() {
   const btn = $('#startBtn');
   const menu = $('#menu');
