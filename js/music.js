@@ -1,5 +1,5 @@
 
-const song = new Audio('assets/audio/alex-morgan-lofi-sunny-cafe-568150.mp3');
+const song = new Audio('assets/audio/alex-morgan-lofi-coffee-shop-568150.mp3');
 song.loop = true;
 song.volume = 0.4;
 
