@@ -287,3 +287,61 @@ const SKILLS = [
   { group: 'Sensors', items: ['Infrared (IR) sensor', 'Ultrasonic sensor', 'LM35 temperature sensor', 'BME280 temperature & humidity sensor', 'Water sensor', 'RFID reader'] },
   { group: 'Output devices', items: ['LCD display', '7-segment display', 'LEDs', 'RGB LED', 'Buzzer', 'Servo motor', 'Relay', 'DC fan'] },
 ];
+const ACHIEVEMENTS = [
+  {
+    title: 'Director’s List Award',
+    what: 'Top 10% of the Diploma in Computer Engineering, academic year 2024/2025',
+    org: 'Temasek Polytechnic',
+    date: 'Jul 2025',
+    skills: ['Academic excellence'],
+    images: ['assets/images/director-list-2025.jpg'],
+  },
+  {
+    title: 'SIM-LSE Regional Data Analytics Challenge 2026 (Singapore Finals)',
+    what: 'Top 10 Finalist',
+    org: 'SIM Global Education',
+    date: 'Sep 2026',
+    skills: ['Data analysis'],
+    images: ['assets/images/sim-lse-dataanalytics.jpg'],
+  },
+  {
+    title: 'NTU NiCE Hack 2026',
+    what: 'Participant, encoding and decoding challenge',
+    org: 'NTU',
+    date: '2026',
+    skills: ['Encoding', 'Decoding'],
+    images: ['assets/images/ntu_nice_hack.jpg'],
+  },
+];
+
+const CERTS = [
+  {
+    title: 'Introduction to Front-End Development',
+    org: 'Meta (Coursera)',
+    date: 'Jun 2026',
+    link: 'https://www.coursera.org/account/accomplishments/records/RUYVG73VULF9',
+    images: ['assets/images/intro_to_front-end_Coursera.png'],
+  },
+  {
+    title: 'Introduction to Artificial Intelligence',
+    org: 'LinkedIn Learning',
+    date: 'Nov 2025',
+    link: 'https://www.linkedin.com/learning/certificates/39283c5e4aa8b69eaa605d9259ca33118311dc2d52f9dfa89e3bb93f1f884efb',
+    images: ['assets/images/intro_to_AI.png'],
+  },
+];
+
+const ACTIVITIES = [
+  {
+    role: 'Participant',
+    org: 'Outward Bound Singapore',
+    about: 'Took part in the Temasek Polytechnic Leadership Programme at Outward Bound Singapore in September 2025.',
+    images: ['assets/images/outward_bound_sg.jpg'],
+  },
+  {
+    role: 'Performer',
+    org: 'Grand Talent Prix, TP Engineering Studies Club and Informatics and IT Studies Club',
+    about: 'Performed as part of Feliq at the Grand Talent Prix in December 2025.',
+    images: ['assets/images/grand_talent_prix.jpg'],
+  },
+];

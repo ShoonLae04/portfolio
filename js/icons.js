@@ -22,6 +22,8 @@ const ICONS = {
   'arrow-left': '<path d="M20 11v2H4v-2zM8 13v2H6v-2zm2 2v2H8v-2zm2 2v2h-2v-2zm-4-6V9H6v2z"/><path d="M10 15V7H8v8zm2 2V5h-2v12z"/>',
   'arrow-right': '<path d="M4 11v2h16v-2zm12 2v2h2v-2zm-2 2v2h2v-2zm-2 2v2h2v-2zm4-6V9h2v2z"/><path d="M14 15V7h2v8zm-2 2V5h2v12z"/>',
   'file-text': '<path d="M6 4H4v16h2zm10-2H6v2h10zm4 4h-2v14h2zm-2 14H6v2h12zM16 4h2v2h-2zm-4 0h2v6h-2z"/><path d="M12 8h6v2h-6zm-4 8h8v2H8zm0-4h8v2H8zm0-4h2v2H8z"/>',
+  'trophy': '<path d="M5 3h14v2H5zM5 5h2v6H5zm12 0h2v6h-2zM7 11h2v2H7zm8 0h2v2h-2zm-6 2h6v2H9zM2 5h3v2H2zm0 2h2v3H2zm1 3h2v2H3zm16-5h3v2h-3zm1 2h2v3h-2zm-1 3h2v2h-2zm-8 5h2v3h-2zm-4 3h10v2H7zm-2 2h14v2H5z"/>',
+  'users': '<path d="M5 2h6v2H5zm10 0h4v2h-4zM5 10h6v2H5zm10 0h4v2h-4zm4-6h2v6h-2zm-8 0h2v6h-2zM3 4h2v6H3zM0 18h2v4H0zm14 0h2v4h-2zm8 0h2v4h-2zM4 14h8v2H4zm12 0h4v2h-4zM2 16h2v2H2zm10 0h2v2h-2zm8 0h2v2h-2z"/>',
 };
 
 // make one <svg> icon by name

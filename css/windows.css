@@ -618,6 +618,51 @@
   height: 14px;
 }
 
+/* ---------- photo cards: achievements and activities ---------- */
+.photo-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));   /* as many columns as fit */
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.photo-cards .card {
+  padding: 0;
+  overflow: hidden;          /* the photo keeps the rounded corners */
+}
+
+.photo-cards .photo {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;         /* fill the frame without stretching */
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px 14px 14px;
+}
+
+.card-date {
+  color: var(--cobalt);
+  font-family: var(--pixel);
+  font-size: 15px;
+}
+
+.linkbtn {
+  align-self: flex-start;    /* only as wide as its text */
+  margin-top: 4px;
+  color: var(--cobalt);
+  font-family: var(--pixel);
+}
+.linkbtn:hover {
+  background: linear-gradient(180deg, #2c4f86, #12305a);
+  color: #fff;
+  border-color: #081a33;
+}
+
+
 /* ---------- cards: education, achievements, activities ---------- */
 .card{
   display:flex;
@@ -701,6 +746,8 @@
   padding: 4px 12px;
   font-size: 14px;
 }
+
+
 
 /* ---------- phones: windows become a sheet at the bottom ---------- */
 @media (max-width: 720px) {

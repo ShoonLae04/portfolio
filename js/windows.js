@@ -178,6 +178,66 @@ const WINDOWS = {
 
   },
 
+  // ----- Achievements & certifications: photo cards -----
+  achievements: {
+    title: 'achievements.sav',
+    icon: 'trophy',
+    render: () => `
+      <h2 class="win-heading small">Achievements &amp; Certifications</h2>
+      <div class="photo-cards">
+        ${ACHIEVEMENTS.map((a) => `
+          <article class="card">
+            ${photo(a.images[0], a.title)}
+            <div class="card-body">
+              <span class="card-date">${esc(a.date)}</span>
+              <b>${esc(a.title)}</b>
+              <span>${esc(a.what)} · ${esc(a.org)}</span>
+              <ul class="chips">${a.skills.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>
+            </div>
+          </article>
+        `).join('')}
+      </div>
+
+      <h3 class="win-label">certifications</h3>
+      <div class="photo-cards">
+        ${CERTS.map((c) => `
+          <article class="card">
+            ${photo(c.images[0], c.title)}
+            <div class="card-body">
+              <span class="card-date">${fmt(c.date)}</span>
+              <b>${fmt(c.title)}</b>
+              <span>${fmt(c.org)}</span>
+              ${c.link ? `<a class="linkbtn" href="${esc(c.link)}" target="_blank" rel="noopener">see certificate</a>` : ''}
+            </div>
+          </article>
+        `).join('')}
+      </div>
+
+
+    `,
+  },
+    // ----- Extra-curricular activities: photo cards -----
+  activities: {
+    title: 'activities.log',
+    icon: 'users',
+    render: () => `
+      <h2 class="win-heading small">Extra-curricular Activities</h2>
+      <div class="photo-cards">
+        ${ACTIVITIES.map((a) => `
+          <article class="card">
+            ${photo(a.images[0], a.role)}
+            <div class="card-body">
+              <b>${esc(a.role)}</b>
+              <span>${fmt(a.org)}</span>
+              <p>${fmt(a.about)}</p>
+            </div>
+          </article>
+        `).join('')}
+      </div>
+    `,
+  },
+
+
 
   contact:{
     title: 'contact',
